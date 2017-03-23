@@ -1,0 +1,70 @@
+
+## 3-21 after installed
+* 如何扩展功能（加入**Answer**)
+* 如何**嵌入**到大系统中
+* 系统概要设计（quiz）
+
+## 3-20 stackedit installed
+
+1. 下载nodeJS（.msi)安装 (npm安装目录加入到path中，可以全局命令行模式下运行）
+1. 安装git（官网下载安装，否则安装gulp要失败。nodeJS采用git来下载东东）
+1. 安装bower （npm install -g bower）
+````
+C:\inetpub\stackedit-master>npm install -g bower
+C:\Users\simon9k\AppData\Roaming\npm\bower -> C:\Users\simon9k\AppData\Roaming\npm\node_modules\bower\bin\bower
+C:\Users\simon9k\AppData\Roaming\npm
+`-- bower@1.8.0
+````
+命令行是用管理员运行的，这样才可以成功创建相关目录，否则安装会失败。
+bower 安装很顺利好像下载很快，不想前面安装gulp，很慢
+
+
+1. 安装相关包
+````
+bower install
+````
+也比较顺利，下载了一段时间，不过总是不断滚动提示，最后显示安装成功一堆包。
+bower命令应该在相应项目文件下运行（以便打开包说明.json文件，以此确认需下载包）
+
+````
+bower crel#8dbda04b129fc0aec01a2a080d1cab26816e11c1                    install crel#8dbda04b12
+bower MutationObservers#~0.2.1                                         install MutationObservers#0.2.4
+bower to-markdown#jquery                                               install to-markdown#28ffe20ede
+bower yaml.js#~0.1.4                                                   install yaml.js#0.1.6
+bower requirejs#~2.1.11                                                install requirejs#2.1.22
+bower alertify.js#fc2e06fa39873363dda199204b8544119ab060bf             install alertify.js#fc2e06fa39
+bower google-diff-match-patch-js#~1.0.0                                install google-diff-match-patch-js#1.0.0
+bower js-sequence-diagrams#c59e2e39d9185e9291f37b73fc596eba5ed33650    install js-sequence-diagrams#c59e2e39d9
+bower FileSaver#*                                                      install FileSaver#1.3.3
+bower monetizejs#~0.2.0                                                install monetizejs#0.2.0
+bower bootstrap-tour#~0.7.1                                            install bootstrap-tour#0.7.3
+bower requirejs-text#~2.0.10                                           install requirejs-text#2.0.15
+bower flowchart#751717d3db6437def9a5f8b1cb73e8bb81b5833a               install flowchart#751717d3db
+bower prism#a12e8692b5f660a0123a06f74935f75386a93042                   install prism#a12e8692b5
+bower pagedown-extra#ea782c3d11eb78f57d00aa819527338996a70721          install pagedown-extra#ea782c3d11
+bower rangy#~1.2.3                                                     install rangy#1.2.3
+bower require-css#0.1.5                                                install require-css#0.1.5
+bower xregexp#300157f34b39b15b7b0dba7608955945d53e61b9                 install xregexp#300157f34b
+bower WeakMap#0.2.4                                                    install WeakMap#0.2.4
+bower waitForImages#~1.4.2                                             install waitForImages#1.4.2
+bower jsondiffpatch#fb9dddf7cd076d8ec89d376c0e9de9223e9888f9           install jsondiffpatch#fb9dddf7cd
+bower jgrowl#~1.2.10                                                   install jgrowl#1.2.13
+bower require-less#0.1.2                                               install require-less#0.1.2
+bower raphael#~2.1.2                                                   install raphael#2.1.4
+bower mousetrap#~1.4.4                                                 install mousetrap#1.4.6
+bower underscore#1.5.1                                                 install underscore#1.5.1
+bower jquery#2.0.3                                                     install jquery#2.0.3
+bower bootstrap#3.0.3                                                  install bootstrap#3.0.3
+bower hammerjs#~1.0.10                                                 install hammerjs#1.0.11
+bower google-code-prettify#~1.0.0                                      install google-code-prettify#1.0.5
+bower stacktrace#~0.6.2                                                install stacktrace#0.6.4
+bower MathJax#2.6.1                                                    install MathJax#2.6.1
+````
+
+1. 启动服务器
+````
+set port=80
+node server.js
+````
+应该在server.js文件所属文件夹下运行
+
