@@ -1,3 +1,7 @@
+## 3-26
+* **gulp**是一个杂务处理工具，帮助打包/压缩/更新依赖/发布等系统维护工作；
+* Ace是本项目的基础实现（editor的），以便在editor过程中就可以代码highlight/格式化等，这个是个github编辑器没有的，马克飞象有；
+* pagedown是本项目的基础，Markdown convertor （editor&convert）的实现；
 
 ## 3-21 after installed
 * 如何扩展功能（加入**Answer**)
