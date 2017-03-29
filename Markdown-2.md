@@ -1,7 +1,13 @@
-## 3-38 
+## 3-29 研究nodejs
+* anatomy of an HTTP Transaction: 一个httpserver，提供若干框架功能，如request/respond/err/pipe等的处理，有点CGI的味道
+* 自带profiler的应用，以发现系统瓶颈（某某函数占用99%系统CPU资源)
+
+
+## 3-28 
 * 通过homework关键字search，发现不少相关管理website，app，但是在作业方面，停留在Download/upload files阶段；
 * stackedit的难度越来越大，随着深入一点学习发现，每一个点都扩展成一个大面:(
 * 从NodeJS开始，了解系统启动运行机制
+[x][-] 用c#实现RegEpr的**答案**机制
 
 
 ## 3-26 about stackeditor
