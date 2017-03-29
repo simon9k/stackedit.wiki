@@ -1,7 +1,7 @@
 ## 3-29 研究nodejs
 * anatomy of an HTTP Transaction: 一个httpserver，提供若干框架功能，如request/respond/err/pipe等的处理，有点CGI的味道
 * 自带profiler的应用，以发现系统瓶颈（某某函数占用99%系统CPU资源)
-* 从server.js->./app/index.js(采用express框架）->./view/editor.html，希望规避掉nodejs/express等框架，直接到页面的实现，这个页面仅看见jquery的script，看来又得学习jquery了：（
+* 从server.js->./app/index.js(采用express框架）->./view/editor.html，希望规避掉nodejs/express等框架，直接到页面的实现，这个页面仅看见requireyJS的script，看来又得学习requirey了，它用来装载复杂的js实现:(
 
 
 ## 3-28 
