@@ -1,3 +1,11 @@
+## 3-30 stackeditor 思考
+* 采用nodejs：可以跨平台，提供了JS为基础的服务器；
+* 采用npm：管理需要的第三方资源；如果其他人要fork等，即可以方便的自动下载相关资源；
+* requireJS：实现复杂的package管理；本身构成复杂，各个package功能划分开，一个优秀的架构；
+* requireJS：提供minify等功能  
+* 在这些架构下：开发（code/debug),发布，测试，运行，变更，等全方面都考虑到了；
+
+
 ## 3-29 研究nodejs
 * anatomy of an HTTP Transaction: 一个httpserver，提供若干框架功能，如request/respond/err/pipe等的处理，有点CGI的味道
 * 自带profiler的应用，以发现系统瓶颈（某某函数占用99%系统CPU资源)
