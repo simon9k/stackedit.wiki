@@ -4,7 +4,7 @@
 * requireJS：实现复杂的package管理；本身构成复杂，各个package功能划分开，一个优秀的架构；
 * requireJS：提供minify等功能  
 * 在这些架构下：开发（code/debug),发布，测试，运行，变更，等全方面都考虑到了；
-
+- [ ] 从server.js开始，看看服务端启动，再到主页，了解主页的加载以及实现
 
 ## 3-29 研究nodejs
 * anatomy of an HTTP Transaction: 一个httpserver，提供若干框架功能，如request/respond/err/pipe等的处理，有点CGI的味道
