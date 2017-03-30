@@ -9,7 +9,7 @@
 * 通过homework关键字search，发现不少相关管理website，app，但是在作业方面，停留在Download/upload files阶段；
 * stackedit的难度越来越大，随着深入一点学习发现，每一个点都扩展成一个大面:(
 * 从NodeJS开始，了解系统启动运行机制
--[ ] 用c#实现RegEpr的**答案**机制
+- [ ] 用c#实现RegEpr的**答案**机制
 
 
 ## 3-26 about stackeditor
