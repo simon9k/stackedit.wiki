@@ -7,6 +7,8 @@
                 deps: ['main']
             };
 ````
+- [ ] 重新安装stackeditor,用debug方式访问
+- [ ] 编写js包，用requireJS管理，optimization，访问
 
 ## 3-30 stackeditor 思考
 * 采用nodejs：可以跨平台，提供了JS为基础的服务器；
