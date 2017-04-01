@@ -7,6 +7,9 @@
                 deps: ['main']
             };
 ````
+* 最简单的extension可以参考实现：public/res/extensions/emailConverter.js
+
+
 - [ ] 重新安装stackeditor,用debug方式访问
 - [ ] 编写js包，用requireJS管理，optimization，访问
 
