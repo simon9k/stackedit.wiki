@@ -1,6 +1,12 @@
 ## 4-1 requireJS dig
 * editor.html中设定了baseUrl, debug or !debug, 分别对应到（public/)res or res-min，查阅两个目录大小，res-min目录仅4M，而res高达70M，这应该是minify的效果。奇怪的是pubic目录没有明确指定，而editor.html和require.js并不在同一个目录，困惑是如何引导到public/res,res-min的？
-
+* editor.html的code明确指定了main.js
+````
+            window.require = {
+                baseUrl: window.baseDir,
+                deps: ['main']
+            };
+````
 
 ## 3-30 stackeditor 思考
 * 采用nodejs：可以跨平台，提供了JS为基础的服务器；
