@@ -1,3 +1,6 @@
+## 4-4
+* staskeditor是如何构建editor页面的，研究该页面如何构造实现相应功能，也就可以参考如何改造；对于需要服务端完成的功能，如PDF等，可以暂不考虑实现；
+
 ## 4-3 stackeditor
 * public/res/layout.js，对editor窗体的整体控制，在这里
 
