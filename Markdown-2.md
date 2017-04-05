@@ -1,4 +1,8 @@
 ## 4-5
+* CJS vs AMD：
+    * NodeJS符合CJS，偏重服务端，有明确的export等指示，比较传统和清晰；
+    * requireJS是推荐AMD的，偏重浏览器端，相对抽象一点，不过关于所谓全局require，局部require的混淆，我是觉得稍微有点晕；
+    * 两种规范目的是解决松耦合包的管理/加载
 * stackedit/app/index.js，还是应该认真研究
 ````
 // Serve landing.html in /
