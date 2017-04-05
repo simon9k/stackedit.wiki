@@ -1,3 +1,18 @@
+## 4-5
+* stackedit/app/index.js，还是应该认真研究
+````
+// Serve landing.html in /
+app.get('/', function(req, res) {
+	res.renderDebug('landing.html');
+});
+
+// Serve editor.html in /viewer
+app.get('/editor', function(req, res) {
+	res.renderDebug('editor.html');
+});
+
+````
+
 ## 4-4
 * staskeditor是如何构建editor页面的，研究该页面如何构造实现相应功能，也就可以参考如何改造；对于需要服务端完成的功能，如PDF等，可以暂不考虑实现；
 
