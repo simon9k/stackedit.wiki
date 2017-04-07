@@ -1,3 +1,11 @@
+## 4-7 back to Nodejs
+* node server.js: server.js中````var app = require('./app');````,直接指到'./app/index.js
+* packadge.json: 表示stackeditor本身也可以作为包，为其它项目所用？ 那么其中的````"main": "res/main.js"````所指定的目录不太对啊，没有完整的路径，应该是"./public/res/main.js",这个要继续研究。
+* 本地安装的stackeditor(可以成功启动web服务的）与本git项目中的文档目录结构有差异，比如多了一个"node_modules",这个应该是采用NMP下载下来的，这一块还是比较混乱，对整个管理架构不了解（安装/部署/调试）。
+
+- [ ] stakeditor本身以包形式提供整体解决方案，如果是这样，改编应用的方式将大变，不用再参考其演示web去实现，而是可以直接引用该包，利用包释放出来的功能，实现MD的编辑等；当然这个包是node的，除非要采用node服务器端，:(((
+- [ ] NMP/bower, stackedit,都可以安装，还没成功，回头看看是什么
+
 ## 4-5
 * CJS vs AMD：
     * NodeJS符合CJS，偏重服务端，有明确的export等指示，比较传统和清晰；
