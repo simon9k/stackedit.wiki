@@ -18,9 +18,11 @@ If there is package.json file, the latest version satisfying the semver rule dec
 ````
 从NPM网站上found stackedit，不知道这个package是如何运作的。
 https://www.npmjs.com/package/stackedit
-用NMP安装stackedit成功的，应该是，在执行C:\inetpub>npm install stackedit后，C:\inetpub>node_modules目录生成了，但下面的内容看不出来与stackedit关联，:(. 不过经过收索，发现C:\inetpub\node_modules\stackedit目录，下面的内容和github上一致。
+用NMP安装stackedit成功的，应该是，在执行C:\inetpub>npm install stackedit后，C:\inetpub>node_modules目录生成了，package.json中dependence都在下面，并且，发现C:\inetpub\node_modules\stackedit目录，下面的内容和github上一致。
 
 bower安装失败，应该是由于没有以管理员方式运行，下载了，但是无法创建目录进行存储；
+stackedit应该是NPM（有package.json)和bower都采用了，原因如下：
+为什么有很多项目 bower 和 npm 都用呢，那是因为要用 bower 管理前端的包，而用 npm 去管理一些后端的包和构建工具，例如，yeoman，grunt，gulp，jshint 等等等等。
 ````
 
 ## 4-5
