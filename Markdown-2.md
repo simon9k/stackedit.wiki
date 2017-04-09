@@ -1,3 +1,13 @@
+## 4-9 
+* NPM:安装nodejs同时自动附带安装;在下载stackeditor项目后，在项目目录下执行NPM，将会根据pakage.json自动下载依赖项目，如下：
+````
+Which version of the package is installed?
+
+If there is no package.json file in the local directory, the latest version of the package is installed.
+
+If there is package.json file, the latest version satisfying the semver rule declared in package.json for that package (if there is any) is installed.
+````
+
 ## 4-7 back to Nodejs
 * node server.js: server.js中````var app = require('./app');````,直接指到'./app/index.js
 * packadge.json: 表示stackeditor本身也可以作为包，为其它项目所用？ 那么其中的````"main": "res/main.js"````所指定的目录不太对啊，没有完整的路径，应该是"./public/res/main.js",这个要继续研究。
@@ -5,6 +15,13 @@
 
 - [ ] stakeditor本身以包形式提供整体解决方案，如果是这样，改编应用的方式将大变，不用再参考其演示web去实现，而是可以直接引用该包，利用包释放出来的功能，实现MD的编辑等；当然这个包是node的，除非要采用node服务器端，:(((
 - [ ] NMP/bower, stackedit,都可以安装，还没成功，回头看看是什么
+````
+从NPM网站上found stackedit，不知道这个package是如何运作的。
+https://www.npmjs.com/package/stackedit
+用NMP安装stackedit成功的，应该是，在执行C:\inetpub>npm install stackedit后，C:\inetpub>node_modules目录生成了，但下面的内容看不出来与stackedit关联，:(. 不过经过收索，发现C:\inetpub\node_modules\stackedit目录，下面的内容和github上一致。
+
+bower安装失败，应该是由于没有以管理员方式运行，下载了，但是无法创建目录进行存储；
+````
 
 ## 4-5
 * CJS vs AMD：
