@@ -2,11 +2,10 @@
 * NPM:安装nodejs同时自动附带安装;在下载stackeditor项目后，在项目目录下执行NPM，将会根据pakage.json自动下载依赖项目，如下：
 ````
 Which version of the package is installed?
-
 If there is no package.json file in the local directory, the latest version of the package is installed.
-
 If there is package.json file, the latest version satisfying the semver rule declared in package.json for that package (if there is any) is installed.
 ````
+* stackedit 采用express这样的web framework，如果不准备用JS的服务端（nodejs或者express），可了解其基本知识后，引导到web页面的加载启动，以便仅了解页面JS的功能实现机制
 
 ## 4-7 back to Nodejs
 * node server.js: server.js中````var app = require('./app');````,直接指到'./app/index.js
