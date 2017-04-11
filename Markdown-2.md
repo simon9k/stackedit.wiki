@@ -11,6 +11,9 @@
     * app.engine('html', require('ejs').renderFile);渲染引擎是html的，不是其它非标准带嵌入代码的框架；
     * 下一步则是研究editor.html即可
 * editor.html
+    * 其中window.baseDir,window.require,是在本文件无显示（var）定义的全局变量，同时赋值了；
+    * /(\?|&)debug($|&)/， 是一个正则表达式，也是一个对象，自己直接可以调用正则表达式对象的方法test（），用以验证表达式是否包含相关字符串；
+    * location.search 属性是一个可读可写的字符串，可设置或返回当前 URL 的查询部分（问号 ? 之后的部分）。
 
 ## 4-9 
 * NPM:安装nodejs同时自动附带安装;在下载stackeditor项目后，在项目目录下执行NPM，将会根据pakage.json自动下载依赖项目，如下：
