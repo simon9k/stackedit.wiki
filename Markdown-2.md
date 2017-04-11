@@ -9,7 +9,8 @@
     * ejs.all,.use,.get,.post等，其实都是route，
     * res.renderDebug, 是本应用特别的对respond.render的再次封装；由于每一次http请求的响应都是新生成的对象，说以要每次都对该次的res重新生成该function
     * app.engine('html', require('ejs').renderFile);渲染引擎是html的，不是其它非标准带嵌入代码的框架；
-
+    * 下一步则是研究editor.html即可
+* editor.html
 
 ## 4-9 
 * NPM:安装nodejs同时自动附带安装;在下载stackeditor项目后，在项目目录下执行NPM，将会根据pakage.json自动下载依赖项目，如下：
