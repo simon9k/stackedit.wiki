@@ -10,10 +10,13 @@
     * res.renderDebug, 是本应用特别的对respond.render的再次封装；由于每一次http请求的响应都是新生成的对象，说以要每次都对该次的res重新生成该function
     * app.engine('html', require('ejs').renderFile);渲染引擎是html的，不是其它非标准带嵌入代码的框架；
     * 下一步则是研究editor.html即可
-* editor.html
+* editor.html （全部是客户端JS）
     * 其中window.baseDir,window.require,是在本文件无显示（var）定义的全局变量，同时赋值了；
     * /(\?|&)debug($|&)/， 是一个正则表达式，也是一个对象，自己直接可以调用正则表达式对象的方法test（），用以验证表达式是否包含相关字符串；
     * location.search 属性是一个可读可写的字符串，可设置或返回当前 URL 的查询部分（问号 ? 之后的部分）。
+    * 根据requierJS规范，在定义了window.require={}后，require.js的引用代码根据相关配置，开始执行；
+    * require.baseUrl如何指向public目录还是没有搞清楚(没有../指向当前editor的上级目录，以及public这个下级目录；
+    * 根据window.require的赋值，deps说明要先载入main.js
 
 ## 4-9 
 * NPM:安装nodejs同时自动附带安装;在下载stackeditor项目后，在项目目录下执行NPM，将会根据pakage.json自动下载依赖项目，如下：
