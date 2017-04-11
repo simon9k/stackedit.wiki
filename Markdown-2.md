@@ -15,7 +15,7 @@
     * /(\?|&)debug($|&)/， 是一个正则表达式，也是一个对象，自己直接可以调用正则表达式对象的方法test（），用以验证表达式是否包含相关字符串；
     * location.search 属性是一个可读可写的字符串，可设置或返回当前 URL 的查询部分（问号 ? 之后的部分）。
     * 根据requierJS规范，在定义了window.require={}后，require.js的引用代码根据相关配置，开始执行；
-    * require.baseUrl如何指向public目录还是没有搞清楚(没有../指向当前editor的上级目录，以及public这个下级目录；
+    * require.baseUrl如何指向public目录还是没有搞清楚(没有../指向当前editor的上级目录，以及public这个下级目录；应该是````app.use(serveStatic(__dirname + '/../public'));````实现指定该目录(这是服务器端实现）
     * 根据window.require的赋值，deps说明要先载入main.js
 
 ## 4-9 
