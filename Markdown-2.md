@@ -16,6 +16,7 @@
     * location.search 属性是一个可读可写的字符串，可设置或返回当前 URL 的查询部分（问号 ? 之后的部分）。
     * 根据requierJS规范，在定义了window.require={}后，require.js的引用代码根据相关配置，开始执行；
     * require.baseUrl如何指向public目录还是没有搞清楚(没有../指向当前editor的上级目录，以及public这个下级目录；应该是````app.use(serveStatic(__dirname + '/../public'));````实现指定该目录(这是服务器端实现）
+    * **果然，根据上述分析：1.纯html；2.纯JS（采用客户端requireJS）；3.指定目录需要手动调整（即将editor.html拷贝到/public/目录下，4.单击editor.html,即可成功打开正常运行**
     * 根据window.require的赋值，deps说明要先载入main.js
 
 ## 4-9 
