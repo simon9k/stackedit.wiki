@@ -1,3 +1,8 @@
+## 4-11
+* res/main.js
+    * rangy: 一个选中处理的框架
+    * core.js: 这看来是一个关键，editor.js的上一层，一直困惑如何调用editor的在这里；
+
 ## 4-10
 * Node server.js: 
     * require package,cluster/http/https, and app，注：443port，是https主端口
