@@ -1,3 +1,6 @@
+## 4-19
+* core.js 中的，"text!html/bodyViewer.html"等，引出了相关页面：/public/res/html/bodyViewer.html
+
 ## 4-11
 * res/main.js
     * rangy: 一个选中处理的框架
