@@ -1,3 +1,12 @@
+## 4-24 how to revamp stackedit
+* 实现一个小的extention
+* 添加button
+* 引出preview窗体
+* 变更整体布局
+* 嵌入到Csharp project中
+
+
+
 ## 4-19
 * core.js 中的，"text!html/bodyViewer.html"等，引出了相关页面：/public/res/html/bodyViewer.html
 
