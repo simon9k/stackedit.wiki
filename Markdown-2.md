@@ -5,6 +5,20 @@
 * 变更整体布局
 * 嵌入到Csharp project中
 
+* how to load default welcome MD file by fileMgr.js (loaded the "WELCOME.md")
+````
+...
+	"text!WELCOME.md"
+], function($, _, constants, core, utils, storage, settings, eventMgr, fileSystem, FileDescriptor, welcomeContent) {
+...
+
+		if(fileDesc === undefined) {
+			var fileSystemSize = _.size(fileSystem);
+			if(fileSystemSize === 0) {
+				// If fileSystem empty create one file
+				fileDesc = fileMgr.createFile(constants.WELCOME_DOCUMENT_TITLE, welcomeContent);
+			}
+````
 
 
 ## 4-19
