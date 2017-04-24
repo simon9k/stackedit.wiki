@@ -4,8 +4,11 @@
 1. print quiz & make quiz on paper & photo quiz & score(by AI & 文字识别)
 
 # scenario #
-1. teacher:publish a homework or a quiz which base on Clouds by mobile
+1. teacher:publish a homework or a quiz which base on Clouds by mobile, basically **it's a MD file** which can onle be deal by our application
+    * web
+    * wechat
 1. student:finish these by mobile online or offline
+    * by web even inside wechat (then send answers to Cloud)
 1. student: sendback to Cloud
 1. Cloud: exam the jobs of student and feed back to teacher
 
