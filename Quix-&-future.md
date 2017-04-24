@@ -3,6 +3,13 @@
 1. online make quiz & score
 1. print quiz & make quiz on paper & photo quiz & score(by AI & 文字识别)
 
+# scenario #
+1. teacher:publish a homework or a quiz which base on Clouds by mobile
+1. student:finish these by mobile online or offline
+1. student: sendback to Cloud
+1. Cloud: exam the jobs of student and feed back to teacher
+
+
 ## to do ##
 1. 一道填空题
     * 如何parse填空: @@
