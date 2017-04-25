@@ -1,3 +1,10 @@
+## 实现extention
+* 参考“developer-guider.md中段落： PageDown events
+* 参考其它extention
+
+
+onPagedownConfigure(editor)
+
 ## 4-24 how to revamp stackedit
 * 实现一个小的extention
 * 添加button
