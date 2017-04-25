@@ -5,7 +5,7 @@
 * 变更整体布局
 * 嵌入到Csharp project中
 
-* how to load default welcome MD file by fileMgr.js (loaded the "WELCOME.md")
+* how to load default welcome MD file by `fileMgr.js` (loaded the "WELCOME.md")
 ````
 ...
 	"text!WELCOME.md"
