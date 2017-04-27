@@ -2,6 +2,7 @@
 1. online create & manage quiz
 1. online make quiz & score
 1. print quiz & make quiz on paper & photo quiz & score(by AI & 文字识别)
+1. saas, can be used by other sys
 
 # scenario #
 1. teacher:publish a homework or a quiz which base on Clouds by mobile, basically **it's a MD file** which can onle be deal by our application
