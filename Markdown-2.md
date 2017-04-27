@@ -1,7 +1,7 @@
-## 实现extention
+## 4-25 实现extention
 * 参考“developer-guider.md中段落： PageDown events `onPagedownConfigure(editor)`
 * 参考其它extention
-
+* 整个在做作业时，类似google codelab （讲解）中一步步完成题目
 
 ## 4-24 how to revamp stackedit
 * 实现一个小的extention
