@@ -1,3 +1,6 @@
+## 5-2 实现extention
+* ` return text.replace(/<(mailto\:)?([^\s>]+@[^\s>]+\.\S+?)>/g, function(match, mailto, email) {`其中的math/mailto/email几个参数在哪里定义和赋值的？看不懂
+
 ## 4-25 实现extention
 * 参考“developer-guider.md中段落： PageDown events `onPagedownConfigure(editor)`
 * 参考其它extention
