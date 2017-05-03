@@ -1,3 +1,7 @@
+## 5-4 用localhost/edit?debug, 可以引导采用非压缩版的代码，机public/res下的，而非/res-min下的
+* extention的hook机制还不了解
+
+
 ## 5-2 实现extention
 * ` return text.replace(/<(mailto\:)?([^\s>]+@[^\s>]+\.\S+?)>/g, function(match, mailto, email) {`其中的math/mailto/email几个参数在哪里定义和赋值的？看不懂
 
