@@ -1,7 +1,7 @@
 ## 5-4 用localhost/edit?debug, 可以引导采用非压缩版的代码，机public/res下的，而非/res-min下的
 * extention的hook机制还不了解
 * 学习RegExp
-
+* 改编emailConverter.js:可以**成功**实现新的替换，但是如果插入的是<input>，将不会出现在最终生成的html中，应该是被拦截了；
 
 ## 5-2 实现extention
 * ` return text.replace(/<(mailto\:)?([^\s>]+@[^\s>]+\.\S+?)>/g, function(match, mailto, email) {`其中的math/mailto/email几个参数在哪里定义和赋值的？看不懂：这是String.replace的一种应用方式，即用函数来替换，本身这里的RegExp有多个可保留的子匹配项（一个正则表达式模式使用括号，将导致相应的子匹配被记住）
