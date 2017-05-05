@@ -1,3 +1,12 @@
+## 5-5 whitelist
+* jmcmanus/pagedown-extra是stackedit基础项目；
+* extentions/santinizer.js 通过whitelist控制转换为安全的HTML
+'	// Safe Block Elements - HTML5
+	var blockElements = _.extend({}, optionalEndTagBlockElements, makeMap("address,article," +
+		"aside,blockquote,caption,center,del,dir,div,dl,figure,figcaption,footer,h1,h2,h3,h4,h5," +
+		"h6,header,hgroup,hr,ins,map,menu,nav,ol,pre,script,section,table,ul"));
+'
+
 ## 5-4 用localhost/edit?debug, 可以引导采用非压缩版的代码，机public/res下的，而非/res-min下的
 * extention的hook机制还不了解
 * 学习RegExp
