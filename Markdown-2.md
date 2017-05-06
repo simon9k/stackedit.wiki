@@ -1,6 +1,6 @@
 ## 5-5 whitelist
 * jmcmanus/pagedown-extra是stackedit基础项目；
-* extentions/santinizer.js 通过whitelist控制转换为安全的HTML
+* extentions/santinizer.js 通过whitelist控制转换为安全的HTML,**在此增加'input'后，输入框可以显示出来了**
 ````
 	// Safe Block Elements - HTML5
 	var blockElements = _.extend({}, optionalEndTagBlockElements, makeMap("address,article," +
