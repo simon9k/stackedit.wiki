@@ -1,3 +1,12 @@
+## 5-10 
+
+## 5-9 RegExp
+* RegExp:使用行内函数来修改匹配的字符，可以用来将**答案**提出，并形成input，该项任务是OK的;
+* input:格式化（宽度/输入控制等），采用预先设定CSS+自定义？
+    * 需要多种答案：数字/整数/block大段文字
+    * 如何简化编写是要点
+* 答案的编号
+
 ## 5-5 whitelist
 * jmcmanus/pagedown-extra是stackedit基础项目；
 * extentions/santinizer.js 通过whitelist控制转换为安全的HTML,**在此增加'input'后，输入框可以显示出来了**
