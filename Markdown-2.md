@@ -2,8 +2,19 @@
 * **藏**：永久保存+使用者看不见
 * MD文件是要下载到客户端的，即使在“答题”阶段，也是先下载到browser中，再由browser解析生成html展示出来。那么browers即包含有answer，并可以加以利用；所以，判题等过程，也是由整个web页完成，而非MD生成的html独立完成；**所以，不必在生成的html中插入JScript，和answer**，而是在主页中增加处理功能，现有设计的<@>方式已经可以实现**藏**的功能。
 * ### MD 结合后台数据收集，也可以成为一个信息收集平台，如：报名表？
-* 国际教育领域，比如是google homework的用户，可能对该系统更感兴趣；
-
+* **国际教育领域**，比如是google homework的用户，可能对该系统更感兴趣；
+* UUID生成[https://github.com/broofa/node-uuid](https://github.com/broofa/node-uuid)
+````
+function generateUUID(){
+    var d = new Date().getTime();
+    var uuid = 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+        var r = (d + Math.random()*16)%16 | 0;
+        d = Math.floor(d/16);
+        return (c=='x' ? r : (r&0x7|0x8)).toString(16);
+    });
+    return uuid;
+};
+````
 
 
 ## 5-10 
