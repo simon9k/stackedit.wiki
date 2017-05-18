@@ -1,3 +1,14 @@
+## 5-18
+* 下面方法，给answer Input增加lisener
+````
+    // 获取文档中的所有元素的列表
+    var elements = document.getElementsByTagName('button');
+
+    // 将bluify作为元素的点击监听函数，当元素被点击时，就会变成蓝色
+    for(var i=0 ; i<elements.length ; i++){
+      elements[i].addEventListener('click', bluify, false);
+````
+
 ## 5-17 如何将answer藏在保存在MD文件中
 * **藏**：永久保存+使用者看不见
 * MD文件是要下载到客户端的，即使在“答题”阶段，也是先下载到browser中，再由browser解析生成html展示出来。那么browers即包含有answer，并可以加以利用；所以，判题等过程，也是由整个web页完成，而非MD生成的html独立完成；**所以，不必在生成的html中插入JScript，和answer**，而是在主页中增加处理功能，现有设计的<@>方式已经可以实现**藏**的功能。
