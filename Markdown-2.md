@@ -1,3 +1,6 @@
+## 5-24 editor页面基本是在这个JS中生成的
+* public/res/layout.js
+
 ## 5-18
 * 下面方法，给answer Input增加lisener
 ````
