@@ -1,3 +1,19 @@
+## 5-25
+* prototype是提供一种动态方式，改变object的定义，包括为object提供新的property/function；这种动态的方式，是JS面向对象的方式，为复杂的系统开发提供了手段。注意这里this的用法，代表了这个object
+````
+function Person(first, last, age, eyecolor) {
+    this.firstName = first;
+    this.lastName = last;
+    this.age = age;
+    this.eyeColor = eyecolor;
+}
+Person.prototype.name = function() {
+    return this.firstName + " " + this.lastName;
+};
+````
+* 对页面的各种元素，进行了object化，这样可以通过编程方式，灵活设置它们的属性/style/响应函数等
+
+
 ## 5-24 editor页面基本是在这个JS中生成的
 * public/res/layout.js
 
