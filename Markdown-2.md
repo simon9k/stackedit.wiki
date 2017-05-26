@@ -1,3 +1,6 @@
+## 5-26
+* https://moodle.org/, 一个网上教育的网站，提供opensource的网校解决方案
+
 ## 5-25
 * prototype是提供一种动态方式，改变object的定义，包括为object提供新的property/function；这种动态的方式，是JS面向对象的方式，为复杂的系统开发提供了手段。注意这里this的用法，代表了这个object
 ````
