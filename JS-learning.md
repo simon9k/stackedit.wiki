@@ -1,3 +1,34 @@
+6-23 
+* 如何载入html文件，然后在JS中动态使用（动态指添加管理节点tag，加入动作等）
+````
+// text.js plugin help to load html file into js like below,
+define([
+	"jquery",
+	"underscore",
+...
+	"text!html/bodyEditor.html",
+	"text!html/bodyViewer.html",
+], function($, _, crel, editor, layout, constants, utils, storage, settings, eventMgr, MonetizeJS, bodyEditorHTML, bodyViewerHTML, settingsTemplateTooltipHTML, settingsPdfOptionsTooltipHTML) {
+ 
+......
+
+//this coded append these html to DOM
+		if(window.viewerMode === true) {
+			document.body.innerHTML = bodyViewerHTML;
+		}
+		else {
+			document.body.innerHTML = bodyEditorHTML;
+		}
+......
+
+//这样后续代码可用，
+		// Add customized buttons
+		var $btnGroupElt = $('.wmd-button-group1');
+		$("#wmd-bold-button").append($('<i class="icon-bold">')).appendTo($btnGroupElt);
+		$("#wmd-italic-button").append($('<i class="icon-italic">')).appendTo($btnGroupElt);
+
+````
+
 6-9
 * eventMgr.js
     * extensionList: 从arguments中获取prototype是Extension的，组成一个array；
