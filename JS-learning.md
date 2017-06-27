@@ -1,6 +1,7 @@
 6-27
 * eventMgr.addListener(eventName, callback),将一个eventName,和callback(listener，可能多个listener)关联起来，实现事件event的触发/分发执行；
- 
+* eventMgr本质上是一个事件对应列表的维护；
+
 
 6-23 
 * 如何载入html文件，然后在JS中动态使用（动态指添加管理节点tag，加入动作等）
