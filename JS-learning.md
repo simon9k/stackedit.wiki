@@ -1,6 +1,7 @@
 6-27
 * eventMgr.addListener(eventName, callback),将一个eventName,和callback(listener，可能多个listener)关联起来，实现事件event的触发/分发执行；
 * eventMgr本质上是一个事件对应列表的维护；
+* extension的触发问题：pageDowneditor触发extension的机制还未清楚，但是通过对emailConverter的研究，传入用以处理的text是一大块，不是全部，但也为过滤到仅包括对应的正则表达式字符才触发对应的extension，也不是一行这种比较小的单位；
 
 
 6-23 
