@@ -4,6 +4,7 @@ todo
 应该找到可行方法，即相关页面元素已经完全生成后的。
 
 统计extension, buttonStat.js 其中响应了`buttonStat.onPreviewFinished = function() {...`可以实现在整体编辑完成后的统计，那么是否可以参考，answerExtension也响应这个事件？
+ok,事件响应成功加入
 
 
 ----
