@@ -3,6 +3,8 @@ todo
 未能实现：直接在extension中的给converter加hook为“postConversion”，这里return的text包含<input class="...">，但实际上此刻document中尚未加入此项element,所以用getElementByID/Class，也是找不到相关element的。
 应该找到可行方法，即相关页面元素已经完全生成后的。
 
+统计extension, buttonStat.js 其中响应了`buttonStat.onPreviewFinished = function() {...`可以实现在整体编辑完成后的统计，那么是否可以参考，answerExtension也响应这个事件？
+
 
 ----
 
