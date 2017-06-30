@@ -1,5 +1,10 @@
 todo
   * input lostfocus show alert
+未能实现：直接在extension中的给converter加hook为“postConversion”，这里return的text包含<input class="...">，但实际上此刻document中尚未加入此项element,所以用getElementByID/Class，也是找不到相关element的。
+应该找到可行方法，即相关页面元素已经完全生成后的。
+
+
+----
 
 * 6.30
    * 整体操作使用流程
