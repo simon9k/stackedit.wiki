@@ -7,6 +7,10 @@ todo
 
 
 ----
+* 7.9
+  * 在编辑MD文件过程中，答题项插入了，--> 在onPreviewFinished(或者说生成html完成后），进行答题项的内容处理（显示处理，如显示input等已经在对应的extension中完成），然后应该-->AnswerSheetMaking
+  * AnswerSheetMaking，建立AnswerList，这是一个全文遍历的过程，建立一个按照先后处理顺序的list
+  * Checking，判定答案是否正确，这也是一个全文遍历的过程，按照先后顺序匹配input的内容与Answerlist中的对应项
 
 * 7.6
   - [x] input onblur show alert
