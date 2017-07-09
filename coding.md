@@ -1,13 +1,12 @@
 todo
-  - [ ] input onblur ，得到标准答案/判定答案
+  - [ ] input onblur ，得到标准答案/判定答案, 基本实现，如何实用化？
   - [ ] 答题toggle butt，“非答题”（标准答案显示，但uneditable），“答题”（空白，editable)
   - [ ] 答题项：^(9,4), 9是标准答案，4是输入预留宽度，**需认真设计，包括多行/数字等输入控制**
   - [x] input onblur show alert
 
-
-
 ----
 * 7.9
+  - [x] input onblur ，得到标准答案/判定答案
   * 在编辑MD文件过程中，答题项插入了，--> 在onPreviewFinished(或者说生成html完成后），进行答题项的内容处理（显示处理，如显示input等已经在对应的extension中完成），然后应该-->AnswerSheetMaking
   * AnswerSheetMaking，建立AnswerList，这是一个全文遍历的过程，建立一个按照先后处理顺序的list
   * Checking，判定答案是否正确，这也是一个全文遍历的过程，按照先后顺序匹配input的内容与Answerlist中的对应项
