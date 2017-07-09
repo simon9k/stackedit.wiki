@@ -1,5 +1,8 @@
 todo
   - [ ] input onblur ，得到标准答案/判定答案, 基本实现，如何实用化？
+  * 对应上，采用attibute
+  * 如果错误，css style
+  - [ ] 选择一张样板数学试卷
   - [ ] 答题toggle butt，“非答题”（标准答案显示，但uneditable），“答题”（空白，editable)
   - [ ] 答题项：^(9,4), 9是标准答案，4是输入预留宽度，**需认真设计，包括多行/数字等输入控制**
   - [x] input onblur show alert
