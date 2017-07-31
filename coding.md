@@ -9,6 +9,7 @@ todo
 
 ----
 * 7.31 long time ...
+  * create answerConverter:OK,还需检查是否OK；
   * 下列代码的iuputElt每次得到的顺序不一定一致；
 `inputElt = document.getElementsByClassName('answer-alpha-1');
         for (i = 0; i < inputElt.length; i++) {
