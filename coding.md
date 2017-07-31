@@ -9,6 +9,11 @@ todo
 
 ----
 * 7.31 long time ...
+  * 下列代码的iuputElt每次得到的顺序不一定一致；
+`inputElt = document.getElementsByClassName('answer-alpha-1');
+        for (i = 0; i < inputElt.length; i++) {
+`
+  * `inputElt[i].value = null;`这种方式不可取，会闪屏；
 
 
 * 7.9
