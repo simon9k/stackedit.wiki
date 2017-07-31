@@ -8,6 +8,9 @@ todo
   - [x] input onblur show alert
 
 ----
+* 7.31 long time ...
+
+
 * 7.9
   - [x] input onblur ，得到标准答案/判定答案
   * 在编辑MD文件过程中，答题项插入了，--> 在onPreviewFinished(或者说生成html完成后），进行答题项的内容处理（显示处理，如显示input等已经在对应的extension中完成），然后应该-->AnswerSheetMaking
