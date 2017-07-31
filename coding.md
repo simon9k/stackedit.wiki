@@ -13,8 +13,9 @@ todo
 `inputElt = document.getElementsByClassName('answer-alpha-1');
         for (i = 0; i < inputElt.length; i++) {
 `
-  * `inputElt[i].value = null;`这种方式不可取，会闪屏；
-
+  * `inputElt[i].value = null;`这种方式不可取，会**闪屏**(输入框中内容），每次调用都有这样的过程，任何convert；
+  * **当前方式在table中无效，相关代码完全被block掉了，根本看不到**
+ 
 
 * 7.9
   - [x] input onblur ，得到标准答案/判定答案
